@@ -1102,5 +1102,41 @@
     "description_zh": "布鲁塞尔已批准向希腊邮政（ELTA）提供约4.9亿欧元的补偿款，以便希腊政府支付其在2021年至2028年期间于全国范围（包括各岛屿地区）提供邮政普遍服务的费用。",
     "cached_at": "2026-12-09 00:38",
     "provider": "Gemini-Free#5(gemini-flash-latest)"
+  },
+  "1e52102defc2e55b": {
+    "title_zh": "希腊商业养殖家禽自2017年以来未发生禽流感疫情",
+    "description_zh": "希腊自2017年以来未在养殖家禽中记录到禽流感病例。然而专家警告指出，随着该病毒在国际范围内的蔓延，进一步加强生物安全防护与疫情监测至关重要。",
+    "cached_at": "2026-12-10 02:53",
+    "provider": "Gemini-Free#1(gemini-flash-latest)"
+  },
+  "7e9cd3d2e6d6af8c": {
+    "title_zh": "15名嫌疑人面临人口贩运指控",
+    "description_zh": "希腊警方在塞萨洛尼基破获了一个涉嫌剥削罗马尼亚妇女的跨国人口贩运网络，目前已有15名嫌疑人面临重罪指控。",
+    "cached_at": "2026-12-10 02:54",
+    "provider": "Gemini-Free#1(gemini-flash-latest)"
+  },
+  "225a581ad5194959": {
+    "title_zh": "新博物馆展现拉夫里奥数百年采矿历史",
+    "description_zh": "全新的拉夫里奥采矿冶金博物馆在前法国拉夫里奥矿业公司建于1875年的机修车间旧址正式开幕。馆内共展出400件展品，系统追溯了该地区从古代延续至今的采矿历史。",
+    "cached_at": "2026-12-10 02:54",
+    "provider": "Gemini-Free#1(gemini-flash-latest)"
+  },
+  "60e136097f89ab1e": {
+    "title_zh": "希腊与意大利在拉奎拉展览中共同庆祝文化遗产",
+    "description_zh": "莉娜·曼多尼在意大利拉奎拉为“勒诺尔芒浮雕”展览揭幕，强调了希腊与意大利之间的深厚文化纽带及考古合作。",
+    "cached_at": "2026-12-10 02:55",
+    "provider": "Gemini-Free#1(gemini-flash-latest)"
+  },
+  "fa64800e62e6aecb": {
+    "title_zh": "希腊大学测试本土矿泉水用于太空旅行",
+    "description_zh": "希腊亚里士多德大学的研究人员在低重力环境下成功测试了希腊矿泉水，旨在探索其在未来宇航员执行月球与火星任务中的应用潜力。",
+    "cached_at": "2026-12-10 02:56",
+    "provider": "Gemini-Free#1(gemini-flash-latest)"
+  },
+  "94833989e27ea243": {
+    "title_zh": "澳大利亚推行16岁以下社交媒体禁令已满一年，成效几何？",
+    "description_zh": "作为全球首创的社交媒体禁令，澳大利亚的这一开创性举措正引发世界多国纷纷效仿。",
+    "cached_at": "2026-12-10 03:25",
+    "provider": "Gemini-Free#6(gemini-flash-latest)"
   }
 }
