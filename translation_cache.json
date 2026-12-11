@@ -1138,5 +1138,95 @@
     "description_zh": "作为全球首创的社交媒体禁令，澳大利亚的这一开创性举措正引发世界多国纷纷效仿。",
     "cached_at": "2026-12-10 03:25",
     "provider": "Gemini-Free#6(gemini-flash-latest)"
+  },
+  "00102c0042494cba": {
+    "title_zh": "玛丽亚·萨卡里出战悉尼联合杯前坦言：“澳大利亚的希腊人与众不同”",
+    "description_zh": "玛丽亚·萨卡里在准备与斯特凡诺斯·西西帕斯携手开启悉尼联合杯网球赛之际表示，澳大利亚希腊裔同胞对她的支持是其他任何地方都无法比拟的。",
+    "cached_at": "2026-12-11 05:20",
+    "provider": "Gemini-Free#1(gemini-flash-latest)"
+  },
+  "48340720889831d9": {
+    "title_zh": "雅典出租车罢工：定于12月15日星期二举行24小时罢工",
+    "description_zh": "因不满强制更换电动汽车的规定，阿提卡大区的出租车司机将于12月15日（周二）早6点至12月16日（周三）早6点在雅典举行24小时罢工。",
+    "cached_at": "2026-12-11 05:20",
+    "provider": "Gemini-Free#2(gemini-flash-latest)"
+  },
+  "306ed6dec171e283": {
+    "title_zh": "希腊统计局数据显示：希腊天然气价格一年内翻倍",
+    "description_zh": "希腊国家统计局（ELSTAT）数据显示，希腊天然气价格在一年内翻了一番，其中11月份民用天然气价格同比暴涨100%。与此同时，该国通胀率已回落至5.4%。",
+    "cached_at": "2026-12-11 05:21",
+    "provider": "Gemini-Free#2(gemini-flash-latest)"
+  },
+  "b73986cdcaa2b7bc": {
+    "title_zh": "以色列经济准备迈入“后内塔尼亚胡时代”",
+    "description_zh": "随着新任总理加迪·埃森科特终结本雅明·内塔尼亚胡多年的执政，以色列经济即将开启新篇章。尽管GDP增长展现出韧性，但埃森科特警告称，日益严重的外交孤立可能会拖累经济。本期节目还将关注：英伟达CEO黄仁勋在第三次国会听证会上就其“在安全问题上的判断失误”致歉，以及澳大……",
+    "cached_at": "2026-12-11 05:21",
+    "provider": "Gemini-Free#2(gemini-flash-latest)"
+  },
+  "62a6866dd677f4a2": {
+    "title_zh": "冯德莱恩表示将不再寻求连任欧盟委员会主席",
+    "description_zh": "冯德莱恩于2019年首次当选欧盟委员会主席，并于2024年开启其第二个五年任期。",
+    "cached_at": "2026-12-11 05:22",
+    "provider": "Gemini-Free#2(gemini-flash-latest)"
+  },
+  "f69d1ba9e7198628": {
+    "title_zh": "尽管以色列持续入侵，美国仍终止针对黎巴嫩公民的临时合法居留身份",
+    "description_zh": "特朗普政府终止了“临时保护身份”（TPS），该政策此前允许黎巴嫩公民在战乱期间合法滞留美国。",
+    "cached_at": "2026-12-11 05:26",
+    "provider": "Gemini-Free#2(gemini-flash-latest)"
+  },
+  "a584633ffc101619": {
+    "title_zh": "戴安娜王妃580万美元“复仇之裙”买家身份揭晓",
+    "description_zh": "买家计划于明年夏季在巴黎的一场展览中展出这件标志性礼服。戴安娜王妃曾于1994年身着此裙公开亮相。",
+    "cached_at": "2026-12-11 05:26",
+    "provider": "Gemini-Free#2(gemini-flash-latest)"
+  },
+  "f47e75efef69d958": {
+    "title_zh": "全球变暖将削弱洋流——这会让欧洲变得更冷吗？",
+    "description_zh": "一个使欧洲大部分地区冬季保持温和的大洋环流系统正在减弱，但其产生的降温效应很可能会被全球变暖所抵消。",
+    "cached_at": "2026-12-11 05:27",
+    "provider": "Gemini-Free#4(gemini-flash-latest)"
+  },
+  "afb6bd11fdae113b": {
+    "title_zh": "加迪·埃森科特取代内塔尼亚胡出任以色列新总理",
+    "description_zh": "在立法议员投票通过其少数派联合政府后，加迪·埃森科特已接替本雅明·内塔尼亚胡出任以色列总理。",
+    "cached_at": "2026-12-11 05:27",
+    "provider": "Gemini-Free#4(gemini-flash-latest)"
+  },
+  "5249dc54835d6435": {
+    "title_zh": "以色列新任总理埃森科特主持召开首次内阁会议",
+    "description_zh": "总理加迪·埃森科特主持了以色列第38届政府的首次内阁会议，并承诺将为全体以色列民众服务。",
+    "cached_at": "2026-12-11 05:29",
+    "provider": "Gemini-Free#4(gemini-flash-latest)"
+  },
+  "17d7ee7430f0e6fb": {
+    "title_zh": "加迪·艾森科特准备领导以色列，国际社会作出反应",
+    "description_zh": "在内塔尼亚胡执政期间以色列陷入国际孤立后，各国领导人对这位新任总理表示欢迎。",
+    "cached_at": "2026-12-11 05:30",
+    "provider": "Gemini-Free#5(gemini-flash-latest)"
+  },
+  "da99ffaa6839e4fd": {
+    "title_zh": "加迪·埃森科特宣誓就任以色列新任总理",
+    "description_zh": "现年66岁的“亚沙尔”党领袖加迪·埃森科特于周四正式宣誓就任以色列第15任总理。",
+    "cached_at": "2026-12-11 05:33",
+    "provider": "Gemini-Free#4(gemini-flash-latest)"
+  },
+  "75977148e7c385aa": {
+    "title_zh": "加迪·埃森科特赢得投票出任以色列新总理",
+    "description_zh": "反对党领袖、前以军总参谋长加迪·埃森科特已成为以色列新任总理。",
+    "cached_at": "2026-12-11 05:33",
+    "provider": "Gemini-Free#4(gemini-flash-latest)"
+  },
+  "4d2933a3e3a6a631": {
+    "title_zh": "古DNA追溯欧洲犬种起源",
+    "description_zh": "一项针对过去4000年间欧洲犬类遗骸的古DNA研究，初步锁定了作为现代犬种遗传先祖的古代犬类种群。",
+    "cached_at": "2026-12-11 05:34",
+    "provider": "Gemini-Free#4(gemini-flash-latest)"
+  },
+  "f6674e2ca56519a4": {
+    "title_zh": "考古学家在意大利发现此前未知的古罗马圆形剧场遗迹",
+    "description_zh": "考古学家在意大利南部古代定居点弗卢梅里菲奥卡利亚发现了此前未知的古罗马圆形剧场遗迹。该成果加入了一系列揭示整座古罗马城市布局的重要考古发现中。萨兰托大学的研究人员最初通过磁法勘探探测到该建筑的痕迹，随后进一步予以确认。",
+    "cached_at": "2026-12-11 05:35",
+    "provider": "Gemini-Free#4(gemini-flash-latest)"
   }
 }
