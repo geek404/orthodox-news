@@ -1612,5 +1612,35 @@
     "description_zh": "特朗普签署新法案，正式将希腊和塞浦路斯确立为东地中海地区的关键战略伙伴。",
     "cached_at": "2026-12-30 23:17",
     "provider": "Gemini-Free#5(gemini-flash-latest)"
+  },
+  "372cf2e9fdaac5f8": {
+    "title_zh": "希腊锡罗斯埃尔穆波利斯主教府",
+    "description_zh": "图片来源：锡罗斯都主教区",
+    "cached_at": "2026-12-31 20:18",
+    "provider": "Gemini-Free#7(gemini-flash-latest)"
+  },
+  "8c9db8eb32755f37": {
+    "title_zh": "俄罗斯与乌克兰开启为期两天的元旦停火，拟交换更多战俘",
+    "description_zh": "继上周圣诞节期间实行的48小时停火之后，另一场为期两天的休战已于莫斯科时间午夜开启。此外，为庆祝东正教主降生节，第三次节日停火定于1月6日至8日期间举行。",
+    "cached_at": "2026-12-31 20:19",
+    "provider": "Gemini-Free#4(gemini-flash-latest)"
+  },
+  "984ef55d011722cc": {
+    "title_zh": "塞浦路斯向联合国通报土耳其侵犯其领空994次",
+    "description_zh": "塞浦路斯向联合国通报，土耳其在2026年8月至10月期间侵犯其领空994次、侵犯领海33次，并指出此类行径对塞浦路斯重新统一的谈判构成了严重威胁。",
+    "cached_at": "2026-12-31 20:19",
+    "provider": "Gemini-Free#5(gemini-flash-latest)"
+  },
+  "371ceab145b8301e": {
+    "title_zh": "希腊拟推行电子遗产档案 供继承人查阅逝者资产与债务",
+    "description_zh": "希腊提议在政务门户网站gov.gr上建立电子遗产档案，使继承人在做出决定前能够清晰查阅逝者的资产和债务状况。",
+    "cached_at": "2026-12-31 20:20",
+    "provider": "Gemini-Free#6(gemini-flash-latest)"
+  },
+  "d675d1dffb75ecd4": {
+    "title_zh": "希腊独立公共收入管理局将要求所有纳税人更改Taxisnet密码",
+    "description_zh": "2027年1月至3月中旬期间，所有希腊纳税人须强制更改Taxisnet密码，相关通知将仅通过myAADE平台发布。",
+    "cached_at": "2026-12-31 20:20",
+    "provider": "Gemini-Free#7(gemini-flash-latest)"
   }
 }
